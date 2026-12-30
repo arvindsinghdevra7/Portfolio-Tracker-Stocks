@@ -77,6 +77,13 @@ export function AuthSplitLayout({ children }: AuthSplitLayoutProps) {
               </span>
             </div>
           </Link>
+
+          <Link
+            href={siteConfig.routes.adminLogin}
+            className="text-xs font-medium text-muted-foreground transition-colors hover:text-primary"
+          >
+            Admin Login →
+          </Link>
         </div>
       </header>
 
