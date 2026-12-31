@@ -38,6 +38,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
         <input
           ref={ref}
           id={inputId}
+          suppressHydrationWarning
           className={cn(
             "h-11 w-full rounded-lg border border-border bg-card px-3 text-sm text-foreground",
             "placeholder:text-muted-foreground transition-colors",

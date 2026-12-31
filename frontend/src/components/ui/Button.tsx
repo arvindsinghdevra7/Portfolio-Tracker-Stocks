@@ -42,6 +42,7 @@ export function Button({
   return (
     <button
       disabled={disabled || isLoading}
+      suppressHydrationWarning
       className={cn(
         "inline-flex items-center justify-center gap-2 rounded-lg font-medium transition-colors",
         "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/40",

@@ -217,17 +217,14 @@ export function AuthFormCard() {
         )}
       </div>
 
-      {/* QuantFolio-style Demo CTA */}
-      <button
-        type="button"
-        onClick={() =>
-          setStatusMessage("Demo mode portfolio dashboard will be built in the next milestone!")
-        }
-        className="flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-primary/40 bg-primary/5 py-3 text-sm font-medium text-primary transition-colors hover:bg-primary/10 cursor-pointer"
+      {/* Demo CTA — opens live /dashboard */}
+      <Link
+        href={siteConfig.routes.dashboard}
+        className="flex w-full items-center justify-center gap-2 rounded-xl border border-dashed border-primary/40 bg-primary/5 py-3 text-sm font-medium text-primary transition-colors hover:bg-primary/10"
       >
         <Sparkles className="h-4 w-4" />
         Try the demo — no sign-up
-      </button>
+      </Link>
 
       {/* Legal Footer */}
       <p className="text-center text-xs text-muted-foreground">
